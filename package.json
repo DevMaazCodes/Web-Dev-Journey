@@ -1,0 +1,21 @@
+{
+  "name": "web-dev-journey",
+  "version": "1.0.0",
+  "description": "This repo will be tracking my Web Development journey starting from zero till complete Full Stack i.e Frontend, Backend and DataBase Management System(DBMS). # Topics am studying/studied - HyperText Markup Langauge (HTML)- Concluded - Cascading Style Sheets (CSS)- Concluded - Figma Basics- Concluded - JavaScript- Concluded",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DevMaazCodes/Web-Dev-Journey.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module", 
+  "bugs": {
+    "url": "https://github.com/DevMaazCodes/Web-Dev-Journey/issues"
+  },
+  "homepage": "https://github.com/DevMaazCodes/Web-Dev-Journey#readme"
+}
