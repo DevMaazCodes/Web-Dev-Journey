@@ -5,9 +5,17 @@ app.use(express.static('public'))
 app.get("/",(req,res)=>{
     res.send("Got it")
 })
-app.post("/",(req, res)=>{
+app.post("/",(req, res)=>{ //post request created and checked using html file for now
     console.log("This is a post request")
     res.send("Hey this is a post request result")
+})
+app.put("/",(req, res)=>{ //put request created and checked using html file for now
+    console.log("This is a put request")
+    res.send("Hey this is a put request result")
+})
+app.delete("/",(req, res)=>{ //delete request created and checked using html file for now
+    console.log("This is a delete request")
+    res.send("Hey this is a delete request result")
 })
 app.listen(port,()=>{
 
