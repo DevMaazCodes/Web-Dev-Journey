@@ -17,6 +17,9 @@ app.delete("/",(req, res)=>{ //delete request created and checked using html fil
     console.log("This is a delete request")
     res.send("Hey this is a delete request result")
 })
+app.get("/index",(req,res)=>{ //this is how we directly send file upon a request we have many another functions for sending like .sendJSON etc...
+    res.sendFile("/sendingHTML.html",{root:__dirname})
+})
 app.listen(port,()=>{
 
 })
