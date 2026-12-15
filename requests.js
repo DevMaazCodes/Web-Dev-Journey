@@ -1,7 +1,9 @@
 const express= require ("express")
 const app= express()
 const port=3000
+const article=("./Router/article.js")
 app.use(express.static('public'))
+app.use('/article',article)
 app.get("/",(req,res)=>{
     res.send("Got it")
 })
