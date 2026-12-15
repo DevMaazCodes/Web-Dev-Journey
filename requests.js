@@ -23,3 +23,4 @@ app.get("/index",(req,res)=>{ //this is how we directly send file upon a request
 app.listen(port,()=>{
 
 })
+//learned about postman software for api testing and debugging, this let us test api without creating entire html file like we need to for post put and delete request
