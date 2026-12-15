@@ -1,9 +1,9 @@
 const express=require("express")
 const router=express.Router()
-router.get("/article",(req,res)=>{
+router.get("/",(req,res)=>{
     res.send("My articles")
 })
-router.get("/article/:slug",(req,res)=>{
+router.get("/:slug",(req,res)=>{
     res.send(`Fetch article for ${req.params.slug}`)
 })
 module.exports=router
