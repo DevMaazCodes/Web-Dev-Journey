@@ -1,6 +1,7 @@
 <nav class="navbar md:navbar-expand bg-1">
         <div class="container-fluid">
-            <a class="navbar-brand" href="#">Navbar</a>
+            <a class="navbar-brand" href="#"><%=brand%></a>
+            <!-- above is the syntax of using variables passed through the js files in our ejs files -->
             <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer"
                 aria-controls="navbarDrawer" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon" aria-hidden="true"></span>
@@ -23,7 +24,7 @@
                                 Menu
                             </button>
                             <div class="menu">
-                                <a class="menu-item" href="#">Action</a>
+                                <a class="menu-item" href="#"><%=text%></a>
                                 <a class="menu-item" href="#">Another action</a>
                                 <hr class="menu-divider">
                                 <a class="menu-item" href="#">Something else here</a>
