@@ -25,3 +25,6 @@ let a=db.about_Me.find({age:19}) //.find is used to read multiple data entries a
 // console.log(a.count()) returns the number of elements found using .find
 let b=db.about_Me.findOne({age:24})//this returns only the first instance where the key value pair is matched
 console.log(b)
+
+db.about_Me.updateOne({age:19},{$set:{age:20}}) //updates the first instance of age:19 data entry to age:20
+db.about_Me.updateMany({age:19},{$set:{age:20}}) //updates all instance of age:19 to age:20
