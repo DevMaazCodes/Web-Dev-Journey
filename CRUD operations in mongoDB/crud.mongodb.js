@@ -28,3 +28,7 @@ console.log(b)
 
 db.about_Me.updateOne({age:19},{$set:{age:20}}) //updates the first instance of age:19 data entry to age:20
 db.about_Me.updateMany({age:19},{$set:{age:20}}) //updates all instance of age:19 to age:20
+db.about_Me.deleteOne({age:20}) //deletes the first instance of age:20 from the collection
+db.about_Me.deleteMany({age:20}) //deletes all the data entries having age:20
+db.about_Me.deleteMany({age:24})
+db.about_Me.deleteMany({age:17})
