@@ -20,3 +20,8 @@ db.about_Me.insertMany([
         "course":"MBA"
     }
 ])
+let a=db.about_Me.find({age:19}) //.find is used to read multiple data entries and the one which has the same key value given in .find(argument) is returned as a cursor
+// console.log(a.toArray()) returns an array of all the data entries found using .find
+// console.log(a.count()) returns the number of elements found using .find
+let b=db.about_Me.findOne({age:24})//this returns only the first instance where the key value pair is matched
+console.log(b)
